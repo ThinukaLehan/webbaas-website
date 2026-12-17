@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nethmi Bridal and Beauty</title>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@600;800&family=Inter:wght@400;600&family=Noto+Sans+Sinhala:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE elegant and calm  IDEA a bridal invitation card  PICTURE a bride's portrait beside the title
+   COLOUR blush ground, deep rose, gold  TYPE Abhaya Libre + Inter  LAYOUT text left, tall portrait right; gallery; price list */
+:root{color-scheme:light dark;--bg:light-dark(#fdf6f7,#1e0b11);--ink:light-dark(#3a0f1d,#f9e8ec);--rose:light-dark(#6b1a33,#e48aa3);--blush:light-dark(#f6e6ea,#2c121a);--gold:#c9a24a;--mute:light-dark(#7a5562,#cfa9b5);--line:light-dark(#ecd3da,#4a2430)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans Sinhala",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.w{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Abhaya Libre",Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0;color:var(--rose)}
+h1{font-size:clamp(40px,6vw,64px)}h2{font-size:clamp(28px,3.5vw,38px);margin-bottom:16px}
+.top{background:var(--blush)}
+.top .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.top p{color:var(--mute);font-size:18px;max-width:46ch}
+.top img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:200px 200px 14px 14px;border:6px solid #fff}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;margin:6px 8px 0 0}
+.wa{background:#25a244;color:#fff}.cl{border:2px solid var(--rose);color:var(--rose)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gal figure{margin:0}.gal img{aspect-ratio:4/3;object-fit:cover;width:100%;border-radius:12px}
+.gal figcaption{font-size:15px;color:var(--mute);margin-top:6px}
+table{width:100%;border-collapse:collapse}
+td{padding:12px 4px;border-bottom:1px solid var(--line)}td:last-child{text-align:right;white-space:nowrap;font-weight:600}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.pkg{border:1px solid var(--gold);border-radius:14px;padding:22px;background:var(--bg)}
+.pkg b{font:800 32px "Abhaya Libre",serif;color:var(--rose);white-space:nowrap}
+.foot{background:#6b1a33;color:#fff;font-size:15px}.foot h2{color:#fff}
+.mark{font-size:13px;opacity:.85;margin-top:16px}
+@media(max-width:760px){.top .w,.cols{grid-template-columns:minmax(0,1fr)}.gal{grid-template-columns:minmax(0,1fr)}.top img{max-width:420px}}
+</style>
+</head>
+<body>
+<header class="top band"><div class="w">
+ <div>
+  <h1>Nethmi Bridal &amp; Beauty</h1>
+  <p>Bridal dressing, hair, nails and facials in Negombo. Saree draping in Kandyan and Indian styles.</p>
+  <p style="font-family:'Noto Sans Sinhala',sans-serif">මනාලියන් සඳහා ඇඳුම්, කොණ්ඩ මෝස්තර සහ රූපලාවන්‍ය සේවා.</p>
+  <a class="btn wa" href="#book">Book on WhatsApp</a><a class="btn cl" href="#prices">See prices</a>
+ </div>
+ <img src="img/sl-hero.jpg" alt="Bride in red and gold bridal dress and jewellery">
+</div></header>
+<section class="band"><div class="w">
+ <h2>Our work</h2>
+ <div class="gal">
+  <figure><img src="img/sl-1.jpg" alt="Make-up artist preparing a bride" loading="lazy"><figcaption>Bridal make-up</figcaption></figure>
+  <figure><img src="img/sl-2.jpg" alt="Salon chairs and mirrors" loading="lazy"><figcaption>Our salon</figcaption></figure>
+  <figure><img src="img/sl-3.jpg" alt="Make-up kit on a vanity table" loading="lazy"><figcaption>Professional products only</figcaption></figure>
+ </div>
+</div></section>
+<section class="band" id="prices" style="background:var(--blush)"><div class="w cols">
+ <div><h2>Price list</h2><table><tbody>
+  <tr><td>Haircut and blow-dry</td><td>LKR 2,500</td></tr><tr><td>Hair colour (from)</td><td>LKR 6,500</td></tr><tr><td>Gel manicure</td><td>LKR 3,000</td></tr><tr><td>Pedicure</td><td>LKR 2,800</td></tr><tr><td>Facial (from)</td><td>LKR 4,500</td></tr><tr><td>Saree draping</td><td>LKR 2,000</td></tr>
+ </tbody></table></div>
+ <div><h2>Bridal packages</h2>
+  <div class="pkg"><b>LKR 45,000</b><p>Full bridal dressing: make-up, hair, saree or gown, plus one trial. Going-away dressing included.</p></div>
+  <div class="pkg" style="margin-top:14px"><b>LKR 9,500</b><p>Bridesmaid or mother of the bride: make-up, hair and draping.</p></div>
+ </div>
+</div></section>
+<footer class="foot band" id="book"><div class="w">
+ <h2>Book an appointment</h2>
+ <p>Open Tuesday to Sunday, 9am to 7pm. Bridal bookings need a LKR 10,000 advance to hold the date.</p>
+ <a class="btn wa" href="#book">WhatsApp +94 77 555 0163</a>
+ <p>88 Main Street, Negombo</p>
+ <p class="mark">Sample site by Web බාස් (WebBaas). Nethmi Bridal &amp; Beauty is a made-up business; prices, address and number are examples. Photos: Unsplash.</p>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amma's Kitchen</title>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&family=Inter:wght@400;600&family=Noto+Sans+Sinhala:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE homely and hungry  IDEA a printed rice-and-curry menu board  PICTURE full-bleed photo of a meal on a leaf
+   COLOUR clay brown, turmeric, chilli red  TYPE Abhaya Libre + Inter  LAYOUT photo hero, photo strip, menu columns */
+:root{color-scheme:light dark;--bg:light-dark(#fff8ec,#1d0d05);--ink:light-dark(#2d1408,#fbecd9);--clay:#2d1408;--tur:#e8a33a;--chi:#c2410c;--mute:light-dark(#6e4a30,#d4b190);--line:light-dark(#ead6b8,#4a2a16)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans Sinhala",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.w{max-width:1100px;margin:0 auto}
+h1,h2,h3{font-family:"Abhaya Libre",Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(42px,6vw,70px);color:var(--tur)}h2{font-size:clamp(28px,3.5vw,40px);margin-bottom:16px}h3{font-size:24px;margin:0 0 8px;color:var(--chi)}
+.hero{position:relative;min-height:min(86svh,700px);display:flex;align-items:flex-end;color:#fbecd9;background:var(--clay)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to right,rgba(30,12,4,.9),rgba(30,12,4,.55) 50%,rgba(30,12,4,.1))}
+.hero .w{position:relative;z-index:1;width:100%}
+.hero p{max-width:48ch;font-size:18px;color:#f6dfc2;margin:12px 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;margin:6px 8px 0 0}
+.wa{background:#25a244;color:#fff}.cl{background:var(--tur);color:#2d1408}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.strip img{aspect-ratio:1;width:100%;object-fit:cover}
+.menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.it{display:flex;justify-content:space-between;gap:12px;border-bottom:1px dashed var(--line);padding:8px 0}
+.it span:last-child{white-space:nowrap;font-weight:600}
+.hrs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.foot{background:var(--clay);color:#fbecd9;font-size:15px}
+.mark{font-size:13px;opacity:.8;margin-top:16px}
+@media(max-width:760px){.menu,.hrs{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <img src="img/rs-hero.jpg" alt="Sri Lankan rice and curry served on a leaf">
+ <div class="band w">
+  <h1>Amma's Kitchen</h1>
+  <p>Home-style rice and curry, kottu and short eats in Ja-Ela. Cooked fresh every morning, the way Amma makes it.</p>
+  <p style="font-family:'Noto Sans Sinhala',sans-serif">ගෙදර රසට බත් සහ ව්‍යංජන, ජා-ඇල.</p>
+  <a class="btn wa" href="#order">Order on WhatsApp</a><a class="btn cl" href="#menu">See menu</a>
+ </div>
+</header>
+<div class="strip">
+ <img src="img/rs-1.jpg" alt="Plate of rice with five curries" loading="lazy">
+ <img src="img/rs-2.jpg" alt="Hoppers and curries for breakfast" loading="lazy">
+ <img src="img/rs-3.jpg" alt="Rice and curry on a lotus leaf" loading="lazy">
+</div>
+<section class="band" id="menu"><div class="w">
+ <h2>Menu</h2>
+ <div class="menu">
+  <div><h3>Rice and curry</h3><div class="it"><span>Vegetable (4 curries)</span><span>LKR 650</span></div><div class="it"><span>Chicken</span><span>LKR 850</span></div><div class="it"><span>Fish</span><span>LKR 900</span></div><div class="it"><span>Egg</span><span>LKR 700</span></div></div>
+  <div><h3>Kottu</h3><div class="it"><span>Vegetable kottu</span><span>LKR 750</span></div><div class="it"><span>Chicken kottu</span><span>LKR 1,050</span></div><div class="it"><span>Cheese kottu</span><span>LKR 1,250</span></div><div class="it"><span>Dolphin kottu</span><span>LKR 1,200</span></div></div>
+  <div><h3>Breakfast and short eats</h3><div class="it"><span>Hoppers with curry (4)</span><span>LKR 550</span></div><div class="it"><span>Fish bun</span><span>LKR 150</span></div><div class="it"><span>Chicken roll</span><span>LKR 180</span></div><div class="it"><span>Milk tea</span><span>LKR 100</span></div></div>
+ </div>
+</div></section>
+<section class="band" style="border-top:1px solid var(--line)"><div class="w hrs">
+ <div><h2>Opening hours</h2><p>Every day, 7:00am to 10:00pm<br>Lunch packets ready from 11:30am</p></div>
+ <div><h2>Parties and office lunch</h2><p>Lunch packets for 20 to 200 people. Order one day ahead on WhatsApp.</p></div>
+</div></section>
+<footer class="foot band" id="order"><div class="w">
+ <h2 style="color:var(--tur)">Order now</h2>
+ <p>WhatsApp your order and pickup time. Delivery within 3 km for orders over LKR 2,000.</p>
+ <a class="btn wa" href="#order">WhatsApp +94 77 555 0187</a>
+ <p>45 Negombo Road, Ja-Ela</p>
+ <p class="mark">Sample site by Web බාස් (WebBaas). Amma's Kitchen is a made-up business; menu, prices, address and number are examples. Photos: Unsplash.</p>
+</div></footer>
+</body>
+</html>

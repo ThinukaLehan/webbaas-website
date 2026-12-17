@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lagoon Breeze Guest House</title>
+<link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@800&family=Inter:wght@400;600&family=Noto+Sans+Sinhala:wght@400&display=swap" rel="stylesheet">
+<style>
+/* VOICE warm holiday welcome  IDEA a seaside postcard  PICTURE full-bleed photo of the house by the lagoon
+   COLOUR lagoon teal, sand, sunrise yellow  TYPE Abhaya Libre + Inter  LAYOUT photo hero with title in its lower corner, rooms as photo cards */
+:root{color-scheme:light dark;--bg:light-dark(#fffdf7,#06222a);--ink:light-dark(#0b2a33,#e8f6f8);--sea:#0e5a6e;--sand:light-dark(#f4e6c8,#123844);--sun:#ffc94a;--mute:light-dark(#4d6a72,#a9c7cd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,"Noto Sans Sinhala",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.w{max-width:1100px;margin:0 auto}
+h1,h2{font-family:"Abhaya Libre",Georgia,serif;line-height:1.05;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(40px,6vw,68px);color:#fff}h2{font-size:clamp(28px,3.5vw,40px);margin-bottom:16px}
+nav{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px max(5vw,16px);color:#fff;z-index:2}
+nav b{font:800 22px "Abhaya Libre",serif}nav a{color:#fff;font-weight:600;text-decoration:none}
+.hero{position:relative;min-height:min(88svh,720px);display:flex;align-items:flex-end;color:#fff;background:#0e5a6e}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(4,30,38,.85),rgba(4,30,38,.15) 55%,rgba(4,30,38,.35))}
+.hero .w{position:relative;z-index:1;width:100%}
+.hero p{max-width:54ch;font-size:18px;color:#e6f5f8;margin:12px 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;margin:6px 8px 0 0}
+.wa{background:#25a244;color:#fff}.cl{background:var(--sun);color:#0b2a33}
+.rooms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.r{background:var(--sand);border-radius:14px;overflow:hidden}
+.r img{aspect-ratio:4/3;width:100%;object-fit:cover}
+.r div{padding:16px 18px 20px}
+.r b{font-size:18px;display:block}.r .p{font:800 28px "Abhaya Libre",serif;white-space:nowrap}
+.r ul{padding-left:18px;margin:8px 0 0;color:var(--mute)}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.split img{border-radius:14px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.inc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;list-style:none;padding:0;margin:0}
+.inc li{border-top:3px solid var(--sea);padding-top:8px;font-weight:600}
+.foot{background:var(--sea);color:#fff;font-size:15px}
+.mark{font-size:13px;opacity:.8;margin-top:16px}
+@media(max-width:760px){.rooms,.split{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <img src="img/gh-hero.jpg" alt="Quiet beach a short walk from the guest house">
+ <nav><b>Lagoon Breeze</b><a href="#book">Book now</a></nav>
+ <div class="band w">
+  <h1>Lagoon Breeze Guest House</h1>
+  <p>Quiet rooms 5 minutes' walk from Negombo beach and 20 minutes from the airport. Free airport pickup for stays of 3 nights or more.</p>
+  <p style="font-family:'Noto Sans Sinhala',sans-serif">මීගමුව වෙරළට විනාඩි 5ක් දුරින් සන්සුන් කාමර.</p>
+  <a class="btn wa" href="#book">Book on WhatsApp</a><a class="btn cl" href="#rooms">See rooms</a>
+ </div>
+</header>
+<section class="band" id="rooms"><div class="w">
+ <h2>Rooms</h2>
+ <div class="rooms">
+  <div class="r"><img src="img/gh-r1.jpg" alt="Garden double room" loading="lazy"><div><b>Garden double</b><span class="p">LKR 9,500</span> / night<ul><li>Garden view, fan</li><li>Breakfast included</li></ul></div></div>
+  <div class="r"><img src="img/gh-r2.jpg" alt="Air-conditioned double room" loading="lazy"><div><b>A/C double</b><span class="p">LKR 12,500</span> / night<ul><li>Air conditioning, hot water</li><li>Breakfast included</li></ul></div></div>
+  <div class="r"><img src="img/gh-r3.jpg" alt="Family room with two beds" loading="lazy"><div><b>Family room</b><span class="p">LKR 17,000</span> / night<ul><li>Sleeps 4, A/C, balcony</li><li>Breakfast for 4</li></ul></div></div>
+ </div>
+</div></section>
+<section class="band" style="background:var(--sand)"><div class="w split">
+ <img src="img/gh-sea.jpg" alt="Room opening onto the sea" loading="lazy">
+ <div><h2>Every stay includes</h2>
+ <ul class="inc"><li>Free Wi-Fi</li><li>Sri Lankan breakfast</li><li>Luggage storage</li><li>Tuk-tuk and tour booking</li><li>Airport pickup (3+ nights)</li><li>Hot water in every room</li></ul></div>
+</div></section>
+<footer class="foot band" id="book"><div class="w">
+ <h2 style="color:#fff">Book your room</h2>
+ <p>Message us on WhatsApp with your dates and number of guests. We reply within an hour, 6am to 10pm.</p>
+ <a class="btn wa" href="#book">WhatsApp +94 77 555 0142</a>
+ <p>12 Lewis Place, Negombo</p>
+ <p class="mark">Sample site by Web බාස් (WebBaas). Lagoon Breeze is a made-up business; prices, address and number are examples. Photos: Unsplash.</p>
+</div></footer>
+</body>
+</html>
