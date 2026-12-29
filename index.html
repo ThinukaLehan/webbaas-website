@@ -197,6 +197,14 @@ label{font-weight:600;font-size:14px;color:var(--mute)}
 input,select{width:100%;font:16px "Plus Jakarta Sans",sans-serif;padding:14px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);margin-top:6px}
 input:focus,select:focus{outline:2px solid var(--c);outline-offset:1px}
 .out{border:1px dashed #4a4652;border-radius:12px;padding:14px;font-size:15px;display:none;white-space:pre-wrap}
+.tick{display:flex;gap:12px;align-items:flex-start;font-weight:600;font-size:15px;color:var(--ink);cursor:pointer}
+.tick input{width:20px;height:20px;margin:2px 0 0;flex:none;accent-color:#ff6b4a}
+.tick small{display:block;font-weight:500;color:var(--mute);font-size:13px;margin-top:2px}
+.hint{font-size:13px;color:var(--mute);margin-top:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.done{display:none;border:1px solid #2c6b45;background:rgba(31,168,85,.08);border-radius:14px;padding:18px}
+.done b{display:block;font-size:18px;margin-bottom:4px}
+.err{display:none;color:#ff8a7a;font-size:14px}
 .row{display:flex;flex-wrap:wrap;gap:10px}
 .b-wa{background:#1fa855;color:#fff}
 .fab{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#1fa855;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.7);transition:transform .2s}
@@ -294,7 +302,7 @@ footer .bar2{height:4px;background:var(--grad)}
   <div class="pk hot"><span class="tag">Most chosen</span><h3>Business site</h3><div class="amt">LKR 25,000</div><p>For businesses with more to show.</p><ul><li>Up to 5 pages</li><li>Menu, rooms or price list</li><li>Photo gallery</li><li>Google Business profile set-up</li><li>Full QR pack: website, WhatsApp, reviews</li><li>Search-engine setup</li></ul><a class="btn b-hot" href="#contact" data-pk="1">Start here</a></div>
   <div class="pk"><h3>Custom build</h3><div class="amt">Let's talk<small>Priced for your project</small></div><p>Need more than a business site? Tell us what you have in mind.</p><ul><li>More than 5 pages</li><li>AI chat assistant (Sinhala + English)</li><li>Online booking or ordering</li><li>Booking or order forms</li><li>Online shop with card payments</li><li>Product catalogue</li><li>Your own admin panel</li><li>Special features for your business</li><li>A clear quote before we start</li></ul><a class="btn b-line" href="#contact" data-pk="2">Tell us what you need</a></div>
  </div>
- <div class="care"><div><h3>Care plan</h3><div class="amt">LKR 3,000<small>per month</small></div></div><p>We look after it, so you don't have to. Hosting and uptime checks, 30 minutes of edits a month for new prices, photos and offers. Cancel any month.</p><a class="btn b-line" href="https://wa.me/94771327551?text=Hi%20Web%20Baas!%20I%27d%20like%20the%20care%20plan.">Add care</a></div>
+ <div class="care"><div><h3>Care plan</h3><div class="amt">LKR 3,000<small>per month</small></div></div><p>We look after it, so you don't have to. Hosting and uptime checks, 30 minutes of edits a month for new prices, photos and offers. Cancel any month.</p><a class="btn b-line" href="#contact" data-care="1">Add care</a></div>
  <p class="fine">Your domain name, like yourbusiness.lk, is extra and is registered in your name.</p>
 </div></section>
 
@@ -326,10 +334,14 @@ footer .bar2{height:4px;background:var(--grad)}
   <div><label for="nm">Business name</label><input id="nm" required placeholder="e.g. Lakmal Stores"></div>
   <div><label for="ty">Type of business</label><select id="ty"><option>Guest house / hotel</option><option>Restaurant / bakery</option><option>Salon / beauty</option><option>Tuition / classes</option><option>Rent-a-car / tours</option><option>Shop / other</option></select></div>
   <div><label for="tw">Town</label><input id="tw" placeholder="e.g. Matara"></div>
-  <div><label for="pk">Package</label><select id="pk"><option>One-page site (LKR 15,000)</option><option selected>Business site (LKR 25,000)</option><option>Custom build (quote)</option><option>Not sure yet</option></select></div>
-  <button class="btn b-hot" type="submit">Write my message</button>
-  <div class="out" id="o" aria-live="polite"></div>
-  <div class="row"><a class="btn b-wa" id="wa" style="display:none" href="https://wa.me/94771327551">Send on WhatsApp</a><button class="btn b-line" type="button" id="cp" style="display:none">Copy message</button></div>
+  <div><label for="ph">Your WhatsApp number</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" required placeholder="e.g. 077 123 4567"><p class="hint">We send your free preview here.</p></div>
+  <div><label for="pk">Package</label><select id="pk"><option>One-page site (LKR 15,000)</option><option selected>Business site (LKR 25,000)</option><option>Custom build (quote)</option><option>Care plan only (for a site I already have)</option><option>Not sure yet</option></select></div>
+  <label class="tick"><input type="checkbox" id="cr"><span>Add the care plan, LKR 3,000 a month<small>Hosting, uptime checks and 30 minutes of edits every month. Cancel any month.</small></span></label>
+  <div class="hp" aria-hidden="true"><input type="checkbox" id="bc" tabindex="-1" autocomplete="off"></div>
+  <button class="btn b-hot" type="submit" id="sb">Send my request</button>
+  <p class="err" id="er" role="alert"></p>
+  <div class="done" id="dn" aria-live="polite"><b>Thanks, we've got it.</b><span id="dt">We'll WhatsApp you within a day with your free preview.</span></div>
+  <div class="row"><a class="btn b-wa" id="wa" style="display:none" href="https://wa.me/94771327551">Chat with us on WhatsApp now</a></div>
  </form>
 </div></section>
 
@@ -348,13 +360,21 @@ for(let r=0;r<R;r++)for(let c=0;c<C;c++){
 }
 wall.innerHTML=h;
 document.querySelectorAll('[data-pk]').forEach(b=>b.addEventListener('click',()=>{document.getElementById('pk').selectedIndex=+b.dataset.pk}));
-const f=document.getElementById('f'),o=document.getElementById('o'),cp=document.getElementById('cp'),wa=document.getElementById('wa');
-f.addEventListener('submit',e=>{e.preventDefault();
- const n=document.getElementById('nm').value.trim()||'my business',t=document.getElementById('ty').value,w=document.getElementById('tw').value.trim(),p=document.getElementById('pk').value;
- o.textContent='Hi Web Baas! I would like a free website preview.\nBusiness: '+n+'\nType: '+t+(w?'\nTown: '+w:'')+'\nPackage: '+p;
- o.style.display='block';cp.style.display='inline-flex';
- wa.href='https://wa.me/94771327551?text='+encodeURIComponent(o.textContent);wa.style.display='inline-flex';});
-cp.addEventListener('click',()=>{navigator.clipboard.writeText(o.textContent).then(()=>{cp.textContent='Copied'}).catch(()=>{cp.textContent='Select the text to copy'})});
+const $=id=>document.getElementById(id),f=$('f'),wa=$('wa'),sb=$('sb'),er=$('er');
+document.querySelectorAll('[data-care]').forEach(b=>b.addEventListener('click',()=>{$('cr').checked=true}));
+f.addEventListener('submit',async e=>{e.preventDefault();
+ const n=$('nm').value.trim(),t=$('ty').value,w=$('tw').value.trim(),ph=$('ph').value.trim(),p=$('pk').value,care=$('cr').checked;
+ if(ph.replace(/\D/g,'').length<9){er.textContent='Please check your WhatsApp number. It should have at least 9 digits.';er.style.display='block';$('ph').focus();return}
+ er.style.display='none';
+ const msg='Hi Web Baas! I would like a free website preview.\nBusiness: '+n+'\nType: '+t+(w?'\nTown: '+w:'')+'\nPackage: '+p+(care?'\nCare plan: yes':'');
+ wa.href='https://wa.me/94771327551?text='+encodeURIComponent(msg);
+ sb.disabled=true;sb.textContent='Sending...';
+ let ok=false;
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({access_key:'532626cd-6f67-424e-9502-d88aaba33840',subject:'New preview request: '+n,from_name:'webbaas.lk',botcheck:$('bc').checked,business:n,type:t,town:w,whatsapp:ph,package:p,care_plan:care?'Yes':'No'})});ok=(await r.json()).success===true}catch(x){}
+ sb.disabled=false;sb.textContent='Send my request';
+ if(ok){$('dt').textContent="We'll WhatsApp you on "+ph+' within a day with your free preview. In a hurry? Chat with us now.';$('dn').style.display='block';sb.style.display='none';wa.style.display='inline-flex'}
+ else{er.textContent="Sorry, that didn't go through. Please send it to us on WhatsApp instead.";er.style.display='block';wa.textContent='Send on WhatsApp';wa.style.display='inline-flex'}
+});
 }
 </script>
 </body>
